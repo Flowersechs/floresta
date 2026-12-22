@@ -28,3 +28,7 @@ Materiais e modelos escaneados: Poly Haven (polyhaven.com), CC0. Corpos, roupas 
 Sons: lista em `CREDITOS.md`, todos CC0.
 
 Versão 1.0: todas as etapas prontas.
+
+## Licença
+
+O código deste projeto usa a licença MIT (veja `LICENSE`). Modelos, texturas, pessoas e gravações de terceiros continuam em CC0, conforme `CREDITOS.md`.
